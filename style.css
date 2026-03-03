@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f7f7f7;
+  color: #222;
+}
+
+.game-wrapper {
+  width: min(95vw, 940px);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+}
+
+.hint {
+  margin: 0 0 0.75rem;
+  color: #555;
+}
+
+canvas {
+  width: 100%;
+  border: 2px solid #dadada;
+  border-radius: 8px;
+  background: #fff;
+  touch-action: manipulation;
+}
+
+.hud {
+  margin-top: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+#restart {
+  background: #222;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background: #111;
+}
+
+.status {
+  margin-top: 0.8rem;
+  font-weight: 600;
+  color: #444;
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dino Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-wrapper">
+      <h1>Offline Dino Runner</h1>
+      <p class="hint">Press <kbd>Space</kbd> / <kbd>↑</kbd> / Tap to jump</p>
+      <canvas id="game" width="900" height="280" aria-label="Dinosaur runner game"></canvas>
+      <div class="hud">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Best: <strong id="best">0</strong></span>
+        <button id="restart" type="button">Restart</button>
+      </div>
+      <p id="status" class="status">Press Space to start</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
